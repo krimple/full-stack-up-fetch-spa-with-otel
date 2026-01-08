@@ -66,7 +66,9 @@ app.delete('/api/authors/:id', (req, res) => {
 
 // Publishers endpoints
 app.get('/api/publishers', (req, res) => {
-  res.json(publishers);
+  setTimeout(() => {
+    res.json(publishers);
+  }, 5000);
 });
 
 app.get('/api/publishers/:id', (req, res) => {
