@@ -40,6 +40,9 @@ importers:
       up-fetch:
         specifier: ^2.5.0
         version: 2.5.0
+      web-vitals:
+        specifier: 5.1.0-soft-navs-2
+        version: 5.1.0-soft-navs-2
     devDependencies:
       '@react-router/dev':
         specifier: 7.10.1
@@ -2306,6 +2309,9 @@ packages:
 
   web-vitals@5.1.0:
     resolution: {integrity: sha512-ArI3kx5jI0atlTtmV0fWU3fjpLmq/nD3Zr1iFFlJLaqa5wLBkUSzINwBPySCX/8jRyjlmy1Volw1kz1g9XE4Jg==}
+
+  web-vitals@5.1.0-soft-navs-2:
+    resolution: {integrity: sha512-4ziqUOplBVDDfnN/2AqoMISlqGZHEF/M52XrOAeHvOYMbIOSeA29jq/f/kq86a4yURQe2esD04r5RAmTZXAJcg==}
 
   webidl-conversions@3.0.1:
     resolution: {integrity: sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ==}
@@ -4732,6 +4738,8 @@ snapshots:
       lightningcss: 1.30.2
 
   web-vitals@5.1.0: {}
+
+  web-vitals@5.1.0-soft-navs-2: {}
 
   webidl-conversions@3.0.1: {}
 
