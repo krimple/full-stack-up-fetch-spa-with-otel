@@ -65,10 +65,12 @@ app.delete('/api/authors/:id', (req, res) => {
 });
 
 // Publishers endpoints
+
+// simulate a slow API response
 app.get('/api/publishers', (req, res) => {
   setTimeout(() => {
     res.json(publishers);
-  }, 5000);
+  }, 4500);
 });
 
 app.get('/api/publishers/:id', (req, res) => {
