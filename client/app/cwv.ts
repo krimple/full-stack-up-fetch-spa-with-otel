@@ -1,5 +1,6 @@
 import { onTTFB, onLCP, onINP, onCLS, onFCP } from 'web-vitals/attribution';
-import { } from './soft-lcp';
+
+const softNavs = true;
 
 onTTFB(metric => {
     console.log('TTFB inbound');
@@ -9,19 +10,19 @@ onTTFB(metric => {
 onINP(metric => {
     console.log('INP inbound');
     console.dir(metric)
-}, { reportSoftNavs: true});
+}, { reportSoftNavs: softNavs});
 
 onLCP(metric => {
     console.log('LCP inbound');
     console.dir(metric)
-}, { reportSoftNavs: true });
+}, { reportSoftNavs: softNavs });
 
 onCLS(metric => {
     console.log('CLS inbound');
     console.dir(metric)
-}, { reportSoftNavs: true });
+}, { reportSoftNavs: softNavs});
 
 onFCP(metric => {
     console.log('FCP inbound');
     console.dir(metric)
-}, { reportSoftNavs: true });
+}, { reportSoftNavs: softNavs });
